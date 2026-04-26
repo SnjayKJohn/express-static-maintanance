@@ -1,0 +1,20 @@
+{
+  "name": "express-539-error-app",
+  "version": "1.0.0",
+  "description": "Express app that always returns 539 error with CORS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["express", "cors", "error", "api"],
+  "author": "",
+  "license": "ISC"
+}
